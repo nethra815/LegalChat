@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# IDE/OS files
+.DS_Store
+.vscode/
