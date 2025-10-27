@@ -12,3 +12,6 @@ __pycache__/
 # IDE/OS files
 .DS_Store
 .vscode/
+
+
+*.pdf
